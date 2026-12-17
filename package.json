@@ -70,8 +70,8 @@
     "Last 1 version"
   ],
   "devDependencies": {
-    "@babel/core": "^7.29.19",
-    "@babel/eslint-parser": "^7.29.17",
+    "@babel/core": "^7.29.20",
+    "@babel/eslint-parser": "^7.29.20",
     "@playwright/test": "^1.61.1",
     "@tradeshift/g11n-langneg": "^1.2.3",
     "acorn": "^8.19.2",
